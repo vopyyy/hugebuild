@@ -1,0 +1,24 @@
+name: Bug
+description: A build came out wrong, or something crashed
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: Include the command you ran and the whole message. A picture helps.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Minecraft version, and your computer (Windows, Mac or Linux)
+    validations:
+      required: true
+  - type: textarea
+    id: build
+    attributes:
+      label: The build
+      description: Paste what "hugebuild info" says. Only attach the file if it is yours to share.
+    validations:
+      required: true

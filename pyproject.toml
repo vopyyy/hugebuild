@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hugebuild"
+description = "Turn huge Minecraft builds into datapacks that need no mods"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dynamic = ["version"]
+keywords = ["minecraft", "datapack", "litematic", "schematic", "worldedit"]
+
+[project.scripts]
+hugebuild = "hugebuild.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "hugebuild.__version__" }

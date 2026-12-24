@@ -1,0 +1,15 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+.DS_Store
+.claude/
+
+# Builds and worlds belong to their makers
+*.litematic
+*.schem
+*.schematic
+*.nbt
+*.mca
+*.zip
